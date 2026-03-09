@@ -1,0 +1,1 @@
+console.log("My name is Okirhie Treasure, I am 19 years old, my favorite programming language is python");
